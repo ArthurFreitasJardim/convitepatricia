@@ -4,7 +4,7 @@ export const site = {
   mes: "Fevereiro",
   ano: "2027",
   dataExtenso: "Sábado, 13 de fevereiro de 2027",
-  horario: "Horário a confirmar",
+  horario: "20:30",
   local: "Bellara Recepções",
   endereco: "Av. Portugal, 750 — Santa Amélia, Belo Horizonte — MG",
 

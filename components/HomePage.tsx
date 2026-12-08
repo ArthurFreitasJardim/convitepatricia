@@ -34,7 +34,6 @@ export function HomePage() {
           </span>
 
           <div className="hero-content">
-            <p className="eyebrow">UM CONVITE FEITO COM AMOR</p>
             <h1 id="hero-title" className="sr-only">
               Paty — 50 Carnavais
             </h1>
@@ -48,12 +47,6 @@ export function HomePage() {
               className="hero-logo"
               sizes="(max-width: 700px) 85vw, 640px"
             />
-
-            <div className="hero-date">
-              <span className="hairline" />
-              SÁBADO <b>13 · 02 · 2027</b>
-              <span className="hairline" />
-            </div>
 
             <a className="hero-scroll" href="#convite">
               Descubra o convite <span aria-hidden="true">↓</span>
@@ -70,9 +63,7 @@ export function HomePage() {
           <h2 className="script-title">A vida merece ser celebrada</h2>
 
           <p className="center-copy">
-            São 50 carnavais, muitas histórias e motivos para agradecer. E não
-            existe jeito melhor de comemorar do que estar pertinho das pessoas
-            que fazem parte da minha vida.
+            Vamos brindar à vida, às histórias e aos novos capítulos.
           </p>
 
           <p className="center-copy highlight-copy">
@@ -93,7 +84,7 @@ export function HomePage() {
               <MapPin size={21} strokeWidth={1.3} />
               <span>ONDE</span>
               <strong>{site.local}</strong>
-              <small>Belo Horizonte · MG</small>
+              <small>{site.endereco}</small>
             </div>
           </div>
         </section>
@@ -138,13 +129,10 @@ export function HomePage() {
             <span />♡<span />
           </div>
 
-          <p className="eyebrow">FALTA POUCO PARA A FESTA</p>
           <h2 className="script-title">Confirme sua presença</h2>
 
           <p className="center-copy">
-            Procure pelo título do seu convite, como{" "}
-            <strong>“Patrícia e família”</strong>. Depois é só escolher quem
-            vai e o tamanho do abadá de cada pessoa.
+            Procure pelo título do seu convite, depois confirme a presença e escolha o tamanho do abadá de cada pessoa
           </p>
 
           <SearchInvitation />

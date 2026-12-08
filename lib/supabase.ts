@@ -73,3 +73,4 @@ export async function deleteInvitation(id: string) {
   const { error } = await client().from("invite_groups").delete().eq("id",id);
   if (error) throw new Error(error.message);
 }
+ 
