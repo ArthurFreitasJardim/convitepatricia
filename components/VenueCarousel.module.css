@@ -1,176 +1,131 @@
-.venueIntro {
-  max-width: 820px;
-  margin: 0 auto 30px;
-  text-align: center;
+
+.sizeTableWrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 15px;
 }
 
-.venueName {
-  margin: 3px 0 0;
-  color: var(--rose2, #f2c7cb);
-  font-family: BelaYasmine, Gabriola, Georgia, serif;
-  font-size: clamp(39px, 7vw, 79px);
-  font-weight: 400;
-  line-height: 1.25;
+.sizeTable {
+  width: 100%;
+  border-collapse: collapse;
+  font: 400 12px/1.5 Arial, sans-serif;
+  text-align: left;
 }
 
-.ornament {
+.sizeTable th,
+.sizeTable td {
+  padding: 10px 5px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.sizeTable thead th {
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.sizeTable tbody th {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.sizeTable tbody td {
+  color: var(--muted);
+}
+
+.sizeTable .quantity {
+  text-align: right;
+  color: var(--rose2);
+  font-weight: 700;
+}
+
+.membersHeading {
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 13px;
-  margin: 2px auto 13px;
-  color: var(--gold, #d6b68a);
-  font-size: 18px;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 20px 0 10px;
+  color: var(--ink);
+  font: 500 12px Arial, sans-serif;
 }
 
-.ornament span {
-  width: 66px;
-  height: 1px;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    var(--gold, #d6b68a)
-  );
+.addMember {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid var(--gold);
+  background: transparent;
+  color: var(--gold);
+  padding: 9px;
+  font: 600 11px Arial, sans-serif;
 }
 
-.ornament span:last-child {
-  transform: rotate(180deg);
-}
-
-.venueDescription {
-  margin: 0;
-  color: var(--muted, #c0afb0);
-  font: 400 15px/1.7 Georgia, serif;
-}
-
-.carousel {
-  width: 100%;
-  margin: 0 auto;
-}
-
-.viewport {
-  width: 100%;
-  height: clamp(270px, 43vw, 500px);
-  position: relative;
-  overflow: hidden;
-  background: #1c1519;
-  border: 1px solid rgba(214, 182, 138, 0.25);
-  touch-action: pan-y;
-}
-
-.track {
+.memberRow {
   display: flex;
-  height: 100%;
-  transition: transform 700ms cubic-bezier(.25, .8, .25, 1);
-  will-change: transform;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 12px 0;
 }
 
-.slide {
-  flex: 0 0 100%;
+.memberInput {
+  flex: 1;
+  min-width: 0;
+}
+
+.memberInput label {
+  margin: 0 0 7px !important;
+}
+
+.memberInput input {
   width: 100%;
-  height: 100%;
 }
 
-.slide img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-}
-
-.arrow {
-  position: absolute;
-  top: 50%;
-  z-index: 1;
+.removeMember {
+  margin-top: 20px;
+  width: 47px;
+  height: 48px;
+  flex-shrink: 0;
   display: grid;
   place-items: center;
-  width: 43px;
-  height: 43px;
-  transform: translateY(-50%);
-  border: 1px solid rgba(255, 255, 255, .5);
-  border-radius: 50%;
-  background: rgba(13, 11, 13, .65);
-  color: #fff;
-  transition: background .2s;
-  backdrop-filter: blur(5px);
+  border: 1px solid var(--border);
+  background: var(--surface2);
+  color: #ecbbbb;
 }
 
-.arrow:hover {
-  background: rgba(13, 11, 13, .9);
+.removeMember:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
 }
 
-.previous {
-  left: 15px;
+.answered {
+  display: block;
+  margin-top: 5px;
+  font: 400 11px/1.5 Arial, sans-serif;
+  color: var(--gold);
 }
 
-.next {
-  right: 15px;
+.preserveNotice {
+  margin: 16px 0 0;
+  border-left: 2px solid var(--gold);
+  padding-left: 10px;
+  color: var(--muted);
+  font: 400 12px/1.6 Arial, sans-serif;
 }
 
-.indicators {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-  padding: 16px 10px 3px;
-}
-
-.dot {
-  width: 9px;
-  height: 9px;
-  padding: 0;
-  border-radius: 99px;
-  border: 1px solid var(--gold, #d6b68a);
-  background: transparent;
-  transition: width .25s, background .25s;
-}
-
-.dot.selected {
-  width: 27px;
-  background: var(--rose, #d99da1);
-  border-color: var(--rose, #d99da1);
-}
-
-@media (max-width: 600px) {
-  .venueIntro {
-    margin-bottom: 22px;
+@media (max-width: 500px) {
+  .membersHeading {
+    align-items: flex-start;
+    flex-direction: column;
   }
 
-  .venueName {
-    font-size: clamp(36px, 9vw, 50px);
+  .sizeTable {
+    font-size: 11px;
   }
 
-  .venueDescription {
-    font-size: 14px;
-  }
-
-  .viewport {
-    height: 265px;
-  }
-
-  .arrow {
-    width: 36px;
-    height: 36px;
-  }
-
-  .previous {
-    left: 10px;
-  }
-
-  .next {
-    right: 10px;
-  }
-
-  .indicators {
-    padding-top: 13px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .track,
-  .dot,
-  .arrow {
-    transition: none;
+  .sizeTable th,
+  .sizeTable td {
+    padding: 9px 3px;
   }
 }

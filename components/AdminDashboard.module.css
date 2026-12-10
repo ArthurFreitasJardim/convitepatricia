@@ -1,0 +1,131 @@
+
+.sizeTableWrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 15px;
+}
+
+.sizeTable {
+  width: 100%;
+  border-collapse: collapse;
+  font: 400 12px/1.5 Arial, sans-serif;
+  text-align: left;
+}
+
+.sizeTable th,
+.sizeTable td {
+  padding: 10px 5px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.sizeTable thead th {
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.sizeTable tbody th {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.sizeTable tbody td {
+  color: var(--muted);
+}
+
+.sizeTable .quantity {
+  text-align: right;
+  color: var(--rose2);
+  font-weight: 700;
+}
+
+.membersHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 20px 0 10px;
+  color: var(--ink);
+  font: 500 12px Arial, sans-serif;
+}
+
+.addMember {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid var(--gold);
+  background: transparent;
+  color: var(--gold);
+  padding: 9px;
+  font: 600 11px Arial, sans-serif;
+}
+
+.memberRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.memberInput {
+  flex: 1;
+  min-width: 0;
+}
+
+.memberInput label {
+  margin: 0 0 7px !important;
+}
+
+.memberInput input {
+  width: 100%;
+}
+
+.removeMember {
+  margin-top: 20px;
+  width: 47px;
+  height: 48px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  background: var(--surface2);
+  color: #ecbbbb;
+}
+
+.removeMember:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.answered {
+  display: block;
+  margin-top: 5px;
+  font: 400 11px/1.5 Arial, sans-serif;
+  color: var(--gold);
+}
+
+.preserveNotice {
+  margin: 16px 0 0;
+  border-left: 2px solid var(--gold);
+  padding-left: 10px;
+  color: var(--muted);
+  font: 400 12px/1.6 Arial, sans-serif;
+}
+
+@media (max-width: 500px) {
+  .membersHeading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .sizeTable {
+    font-size: 11px;
+  }
+
+  .sizeTable th,
+  .sizeTable td {
+    padding: 9px 3px;
+  }
+}
